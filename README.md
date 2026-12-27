@@ -16,6 +16,9 @@ docker compose up
 The API is at http://localhost:8080. After changing code, run
 `docker compose up --build`.
 
+## exec into databse
+`docker compose exec db psql -U app -d app`
+
 ## Make targets
 
 | Command | What it does | Needs Docker |
